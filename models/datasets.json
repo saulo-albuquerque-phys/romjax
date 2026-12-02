@@ -1,0 +1,6 @@
+{
+ "SEOBNRv5HM": "data/datasets/SEOBNRv5HM_25k.h5",
+ "IMRPhenomTHM": "data/datasets/IMRPhenomTHM_25k.h5",
+ "TEOBResumS": "data/datasets/TEOBResumS_25k.h5",
+ "NRHybSur3dq8": "data/datasets/NRHybSur3dq8_25k.h5"
+}

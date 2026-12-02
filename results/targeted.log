@@ -1,0 +1,2 @@
+snr100: SNR 100.0, d_L 269 Mpc, {'mtot': 120.0, 'q': 2.5, 'chi1': 0.4, 'chi2': -0.2} -> results/targeted/snr100.npz
+kink: SNR 25.0, d_L 843 Mpc, {'mtot': 120.0, 'q': 5.0, 'chi1': 0.517, 'chi2': -0.6} -> results/targeted/kink.npz

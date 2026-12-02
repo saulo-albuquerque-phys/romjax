@@ -1,0 +1,21 @@
+{
+ "dataset": "GW_SBI_Ringdown/data/calib/seob_more.h5",
+ "build": {
+  "n_basis": 1500,
+  "n_test": 300,
+  "representation": {
+   "name": "coorbital"
+  },
+  "reducer": {
+   "name": "greedy",
+   "tol": 1e-12
+  },
+  "regressor": {
+   "name": "tps",
+   "degree": 3,
+   "smoothing": 0.0
+  },
+  "quality_filter": null
+ },
+ "provenance": "seob_more.h5: 11700 training of 12000, model SEOBNRv5HM, q_density=edge (w=4, knee=2), model settings [rtol_ode=1e-13,atol_ode=1e-14]"
+}

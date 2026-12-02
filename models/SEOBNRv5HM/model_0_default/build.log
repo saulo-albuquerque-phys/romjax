@@ -1,0 +1,130 @@
+cache_version 3 | odd-m branch: R(mod 2pi) = 0.994, R(mod pi) = 0.977
+    basis A22   :   23 elements  (final residual^2 6.2e-13)
+    basis P22   :   17 elements  (final residual^2 6.6e-13)
+    basis Re_21 :   40 elements  (final residual^2 7.9e-13)
+    basis Im_21 :   34 elements  (final residual^2 9.3e-13)
+    basis Re_33 :   47 elements  (final residual^2 9.9e-13)
+    basis Im_33 :   30 elements  (final residual^2 7.7e-13)
+    basis Re_32 :   42 elements  (final residual^2 8.5e-13)
+    basis Im_32 :   56 elements  (final residual^2 8.9e-13)
+    basis Re_44 :   34 elements  (final residual^2 9.4e-13)
+    basis Im_44 :   44 elements  (final residual^2 9.5e-13)
+    basis Re_43 :   64 elements  (final residual^2 1.0e-12)
+    basis Im_43 :   69 elements  (final residual^2 8.4e-13)
+    basis Re_55 :   64 elements  (final residual^2 8.3e-13)
+    basis Im_55 :   51 elements  (final residual^2 9.8e-13)
+615 coefficients in total (greedy, 694 s)
+RBF fit: 11700 centres, degree-3 polynomial, 615 outputs, max training residual 4.6e-09 (standardised)
+                     median        90%        max
+  (2, 2)            9.5e-08    1.1e-06    4.7e-05
+  (2, 1)            2.1e-07    3.8e-06    9.5e-02
+  (3, 3)            4.8e-07    7.8e-06    6.7e-02
+  (3, 2)            4.5e-07    5.8e-06    1.4e-03
+  (4, 4)            9.6e-07    1.0e-05    3.0e-04
+  (4, 3)            2.0e-06    1.8e-04    6.4e-02
+  (5, 5)            2.9e-06    4.4e-05    1.7e-01
+  h+ all modes      1.5e-07    1.6e-06    6.2e-05
+  h+ (2,2) only     9.5e-08    1.1e-06    4.7e-05
+{
+ "build_s": 980.207631111145,
+ "timings": {
+  "reduction_s": 693.633229970932,
+  "projection_s": 206.77992391586304,
+  "regression_s": 61.787352085113525
+ },
+ "n_excluded": 0,
+ "same_names": true,
+ "basis_sizes_new": {
+  "A22": 23,
+  "P22": 17,
+  "Re_21": 40,
+  "Im_21": 34,
+  "Re_33": 47,
+  "Im_33": 30,
+  "Re_32": 42,
+  "Im_32": 56,
+  "Re_44": 34,
+  "Im_44": 44,
+  "Re_43": 64,
+  "Im_43": 69,
+  "Re_55": 64,
+  "Im_55": 51
+ },
+ "basis_sizes_ref": {
+  "A22": 23,
+  "P22": 17,
+  "Re_21": 40,
+  "Im_21": 34,
+  "Re_33": 47,
+  "Im_33": 30,
+  "Re_32": 42,
+  "Im_32": 56,
+  "Re_44": 34,
+  "Im_44": 44,
+  "Re_43": 64,
+  "Im_43": 69,
+  "Re_55": 64,
+  "Im_55": 51
+ },
+ "same_basis_sizes": true,
+ "basis_max_abs_diff": 0.0,
+ "centres_max_abs_diff": 3.9968028886505635e-15,
+ "weights_rel_diff": 4.82542501016092e-10,
+ "waveform_max_rel_diff": {
+  "(2, 2)": 3.425555899250337e-12,
+  "(2, 1)": 2.6169835336999854e-11,
+  "(3, 3)": 5.151685839321724e-11,
+  "(3, 2)": 4.634682632187025e-12,
+  "(4, 4)": 7.621243119535564e-12,
+  "(4, 3)": 2.1075881512608097e-11,
+  "(5, 5)": 5.784401163174943e-10
+ },
+ "held_out": {
+  "(2, 2)": {
+   "median": 9.530191996676152e-08,
+   "p90": 1.0624366864275832e-06,
+   "max": 4.728753666716212e-05
+  },
+  "(2, 1)": {
+   "median": 2.095520379996607e-07,
+   "p90": 3.830726772913185e-06,
+   "max": 0.09513908629960521
+  },
+  "(3, 3)": {
+   "median": 4.789897820600686e-07,
+   "p90": 7.80323190987533e-06,
+   "max": 0.06662129357240232
+  },
+  "(3, 2)": {
+   "median": 4.457985141037568e-07,
+   "p90": 5.834762513301508e-06,
+   "max": 0.0013687300008762282
+  },
+  "(4, 4)": {
+   "median": 9.575202784550818e-07,
+   "p90": 1.0214451165468931e-05,
+   "max": 0.0002964384240311535
+  },
+  "(4, 3)": {
+   "median": 1.9634468089724244e-06,
+   "p90": 0.00017983615786240138,
+   "max": 0.06370905651279768
+  },
+  "(5, 5)": {
+   "median": 2.881189388070915e-06,
+   "p90": 4.397518230446773e-05,
+   "max": 0.16849612840514017
+  },
+  "h+ all modes": {
+   "median": 1.547918087596578e-07,
+   "p90": 1.6294988439691249e-06,
+   "max": 6.215081935356803e-05
+  },
+  "h+ (2,2) only": {
+   "median": 9.476352474946381e-08,
+   "p90": 1.0620207361755637e-06,
+   "max": 4.726135673061016e-05
+  }
+ },
+ "reference": "GW_SBI_Ringdown/data/calib/hm_more.npz"
+}

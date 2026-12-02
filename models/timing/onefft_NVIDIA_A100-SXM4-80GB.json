@@ -1,0 +1,11 @@
+{
+ "device": "NVIDIA A100-SXM4-80GB",
+ "platform": "gpu",
+ "surrogate": "models/timing/SEOBNRv5HM_24k_timing_only.npz",
+ "agreement": null,
+ "us_per_call": {
+  "1": {"marginalised_7fft": 776.4460000316831, "fixed_phase_7fft": 720.0569999668005, "fixed_phase_1fft": 364.13750001429435},
+  "64": {"marginalised_7fft": 41.16539062426483, "fixed_phase_7fft": 41.78106249952407, "fixed_phase_1fft": 21.885609374550086},
+  "512": {"marginalised_7fft": 37.021312499940784, "fixed_phase_7fft": 36.67788671868344, "fixed_phase_1fft": 18.92042578133246}
+ }
+}

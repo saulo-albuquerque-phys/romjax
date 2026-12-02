@@ -1,0 +1,43 @@
+{
+ "threads": "1",
+ "n": 20,
+ "models": {
+  "SEOBNRv5HM": {
+   "median_s": 0.28923231499720714,
+   "p10_s": 0.22193862659769364,
+   "p90_s": 0.42444251530687327,
+   "waveforms_per_s": 3.45742833061256,
+   "settings": "rtol_ode=1e-13,atol_ode=1e-14",
+   "version": "pyseobnr 0.3.7",
+   "model_call_median_s": 0.1591045090026455
+  },
+  "IMRPhenomTHM": {
+   "median_s": 0.15690267299942207,
+   "p10_s": 0.11543810260336614,
+   "p90_s": 0.2292276464999304,
+   "waveforms_per_s": 6.373377718069108,
+   "settings": "",
+   "version": "lalsuite 7.26.15",
+   "model_call_median_s": 0.0627595410005597
+  },
+  "TEOBResumS": {
+   "median_s": 0.27329689700127346,
+   "p10_s": 0.21949456709844525,
+   "p90_s": 0.435694139198313,
+   "waveforms_per_s": 3.6590243466808934,
+   "settings": "ode_abstol=1e-14,ode_reltol=1e-14",
+   "version": "teobresums 4.4.1",
+   "model_call_median_s": 0.16925167099907412
+  },
+  "NRHybSur3dq8": {
+   "median_s": 0.09461347699834732,
+   "p10_s": 0.09058812810544623,
+   "p90_s": 0.1146130420951522,
+   "waveforms_per_s": 10.56931878761276,
+   "settings": "",
+   "version": "gwsurrogate 1.1.9",
+   "model_call_median_s": 0.05401385999721242
+  }
+ },
+ "note": "median_s: the model call plus alignment and interpolation onto the surrogate grid (what a user of the model's own output would also need for a likelihood on that grid); model_call_median_s: the model call alone"
+}

@@ -1,0 +1,21 @@
+{
+ "dataset": "GW_SBI_Ringdown/data/qedge_thm/IMRPhenomTHM_edge.h5",
+ "build": {
+  "n_basis": 1500,
+  "n_test": 300,
+  "representation": {
+   "name": "coorbital"
+  },
+  "reducer": {
+   "name": "greedy",
+   "tol": 1e-12
+  },
+  "regressor": {
+   "name": "tps",
+   "degree": 3,
+   "smoothing": 0.0
+  },
+  "quality_filter": null
+ },
+ "provenance": "IMRPhenomTHM_edge.h5: 5700 training of 6000, model IMRPhenomTHM, q_density=uniform"
+}

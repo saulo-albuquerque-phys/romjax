@@ -1,0 +1,30 @@
+SEOBNRv5HM / model_5_gpr
+{"n_basis": 1500, "n_test": 300, "n_train": 12000, "test_from_row": 24000, "representation": {"name": "coorbital", "pn_phase_order": 0.0, "amp_pn": false}, "reducer": {"name": "greedy", "tol": 1e-12}, "regressor": {"name": "gpr", "noise": null, "n_hyper": 2000, "n_starts": 4, "seed": 0}, "quality_filter": null, "sampling": {"name": "full"}}
+cache_version 3 | odd-m branch: R(mod 2pi) = 0.993, R(mod pi) = 0.974
+    basis A22   :   22 elements  (final residual^2 7.8e-13)
+    basis P22   :   18 elements  (final residual^2 7.8e-13)
+    basis Re_21 :   38 elements  (final residual^2 9.0e-13)
+    basis Im_21 :   34 elements  (final residual^2 7.8e-13)
+    basis Re_33 :   44 elements  (final residual^2 9.2e-13)
+    basis Im_33 :   29 elements  (final residual^2 9.5e-13)
+    basis Re_32 :   41 elements  (final residual^2 9.8e-13)
+    basis Im_32 :   54 elements  (final residual^2 9.8e-13)
+    basis Re_44 :   35 elements  (final residual^2 9.3e-13)
+    basis Im_44 :   42 elements  (final residual^2 9.1e-13)
+    basis Re_43 :   65 elements  (final residual^2 9.9e-13)
+    basis Im_43 :   70 elements  (final residual^2 9.9e-13)
+    basis Re_55 :   63 elements  (final residual^2 9.6e-13)
+    basis Im_55 :   52 elements  (final residual^2 9.9e-13)
+607 coefficients in total (greedy, 409 s)
+GPR fit: 12000 points, Matern-5/2, ell [1.937, 1.424, 2.807], signal 1.823, noise 1.3e-02 (learned; hyperparameters on 2000 points, nlml -2.972)
+                     median        90%        max
+  (2, 2)            9.9e-08    1.9e-06    4.5e-05
+  (2, 1)            2.2e-07    1.1e-05    4.8e-01
+  (3, 3)            6.1e-07    1.9e-05    3.9e-01
+  (3, 2)            4.7e-07    7.8e-06    2.6e-03
+  (4, 4)            9.0e-07    1.5e-05    6.5e-04
+  (4, 3)            2.9e-06    4.2e-04    9.4e-01
+  (5, 5)            2.9e-06    5.3e-05    6.8e-01
+  h+ all modes      1.8e-07    3.0e-06    1.1e-04
+  h+ (2,2) only     9.9e-08    1.9e-06    4.5e-05
+done in 785 s: 607 coefficients, h+ median 1.79e-07

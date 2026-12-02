@@ -1,0 +1,44 @@
+{
+ "model": "TEOBResumS",
+ "variant": "model_8_pca_matched",
+ "dataset": "GW_SBI_Ringdown/data/qedge_teob/TEOBResumS_edge.h5",
+ "build": {
+  "n_basis": 1500,
+  "n_test": 300,
+  "representation": {
+   "name": "coorbital",
+   "pn_phase_order": 0.0,
+   "amp_pn": false
+  },
+  "reducer": {
+   "name": "pca",
+   "n": {
+    "A22": 31,
+    "P22": 21,
+    "Re_21": 69,
+    "Im_21": 77,
+    "Re_33": 71,
+    "Im_33": 80,
+    "Re_32": 103,
+    "Im_32": 110,
+    "Re_44": 80,
+    "Im_44": 81,
+    "Re_43": 109,
+    "Im_43": 113,
+    "Re_55": 87,
+    "Im_55": 90
+   },
+   "tol": null
+  },
+  "regressor": {
+   "name": "tps",
+   "degree": 3,
+   "smoothing": 0.0
+  },
+  "quality_filter": "attachment",
+  "sampling": {
+   "name": "full"
+  }
+ },
+ "provenance": "TEOBResumS_edge.h5: 5389 training of 6000, model TEOBResumS, q_density=edge"
+}

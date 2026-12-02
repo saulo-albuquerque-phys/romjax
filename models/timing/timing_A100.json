@@ -1,0 +1,1787 @@
+{
+ "device": "NVIDIA A100-SXM4-80GB",
+ "platform": "gpu",
+ "x64": true,
+ "source": "parsed from timing_A100.log (Colab stdout; run truncated after NRHybSur3dq8 GPR 12k batch 1024)",
+ "results": {
+  "SEOBNRv5HM:model_0_default_ladder_6k": {
+   "us_per_system": {
+    "1": {
+     "coefficients": 105.33,
+     "modes": 303.24,
+     "grad": 565.68
+    },
+    "2": {
+     "coefficients": 76.06,
+     "modes": 214.18,
+     "grad": 424.36
+    },
+    "4": {
+     "coefficients": 37.42,
+     "modes": 112.87,
+     "grad": 217.31
+    },
+    "8": {
+     "coefficients": 20.64,
+     "modes": 71.14,
+     "grad": 132.99
+    },
+    "16": {
+     "coefficients": 7.55,
+     "modes": 45.09,
+     "grad": 94.18
+    },
+    "32": {
+     "coefficients": 4.61,
+     "modes": 26.58,
+     "grad": 64.55
+    },
+    "64": {
+     "coefficients": 3.92,
+     "modes": 21.29,
+     "grad": 51.32
+    },
+    "128": {
+     "coefficients": 2.23,
+     "modes": 17.34,
+     "grad": 44.5
+    },
+    "256": {
+     "coefficients": 1.78,
+     "modes": 15.9,
+     "grad": 43.86
+    },
+    "512": {
+     "coefficients": 1.1,
+     "modes": 14.61,
+     "grad": 38.37
+    },
+    "1024": {
+     "coefficients": 0.65,
+     "modes": 11.83,
+     "grad": 37.1
+    },
+    "2048": {
+     "coefficients": 0.58,
+     "modes": 11.88,
+     "grad": 37.17
+    },
+    "4096": {
+     "coefficients": 0.53,
+     "modes": 11.92,
+     "grad": 35.82
+    }
+   }
+  },
+  "SEOBNRv5HM:model_0_default_ladder_12k": {
+   "us_per_system": {
+    "1": {
+     "coefficients": 153.24,
+     "modes": 314.61,
+     "grad": 620.73
+    },
+    "2": {
+     "coefficients": 85.12,
+     "modes": 226.74,
+     "grad": 452.78
+    },
+    "4": {
+     "coefficients": 46.88,
+     "modes": 119.06,
+     "grad": 230.92
+    },
+    "8": {
+     "coefficients": 20.8,
+     "modes": 75.1,
+     "grad": 141.06
+    },
+    "16": {
+     "coefficients": 12.08,
+     "modes": 47.82,
+     "grad": 99.28
+    },
+    "32": {
+     "coefficients": 5.87,
+     "modes": 27.75,
+     "grad": 67.34
+    },
+    "64": {
+     "coefficients": 4.69,
+     "modes": 22.12,
+     "grad": 53.07
+    },
+    "128": {
+     "coefficients": 3.28,
+     "modes": 18.54,
+     "grad": 46.65
+    },
+    "256": {
+     "coefficients": 2.38,
+     "modes": 16.39,
+     "grad": 43.73
+    },
+    "512": {
+     "coefficients": 1.32,
+     "modes": 14.91,
+     "grad": 41.72
+    },
+    "1024": {
+     "coefficients": 1.13,
+     "modes": 14.37,
+     "grad": 38.51
+    },
+    "2048": {
+     "coefficients": 1.06,
+     "modes": 12.43,
+     "grad": 38.6
+    },
+    "4096": {
+     "coefficients": 1.02,
+     "modes": 12.44,
+     "grad": 38.02
+    }
+   }
+  },
+  "SEOBNRv5HM:model_0_default_ladder_24k": {
+   "us_per_system": {
+    "1": {
+     "coefficients": 214.16,
+     "modes": 379.2,
+     "grad": 672.97
+    },
+    "2": {
+     "coefficients": 115.73,
+     "modes": 249.75,
+     "grad": 481.25
+    },
+    "4": {
+     "coefficients": 56.61,
+     "modes": 129.3,
+     "grad": 257.11
+    },
+    "8": {
+     "coefficients": 32.42,
+     "modes": 79.98,
+     "grad": 149.2
+    },
+    "16": {
+     "coefficients": 14.28,
+     "modes": 51.8,
+     "grad": 107.2
+    },
+    "32": {
+     "coefficients": 9.15,
+     "modes": 30.07,
+     "grad": 73.4
+    },
+    "64": {
+     "coefficients": 6.28,
+     "modes": 23.44,
+     "grad": 57.58
+    },
+    "128": {
+     "coefficients": 5.28,
+     "modes": 20.16,
+     "grad": 51.48
+    },
+    "256": {
+     "coefficients": 3.92,
+     "modes": 17.61,
+     "grad": 49.77
+    },
+    "512": {
+     "coefficients": 2.78,
+     "modes": 16.12,
+     "grad": 43.2
+    },
+    "1024": {
+     "coefficients": 2.51,
+     "modes": 13.31,
+     "grad": 42.21
+    },
+    "2048": {
+     "coefficients": 2.43,
+     "modes": 13.34,
+     "grad": 41.82
+    },
+    "4096": {
+     "coefficients": 2.35,
+     "modes": 13.37,
+     "grad": 42.11
+    }
+   }
+  },
+  "SEOBNRv5HM:model_5_gpr_ladder_6k": {
+   "us_per_system": {
+    "1": {
+     "coefficients": 126.06,
+     "modes": 315.71,
+     "grad": 599.69
+    },
+    "2": {
+     "coefficients": 74.52,
+     "modes": 223.88,
+     "grad": 417.72
+    },
+    "4": {
+     "coefficients": 34.29,
+     "modes": 119.07,
+     "grad": 219.66
+    },
+    "8": {
+     "coefficients": 17.49,
+     "modes": 70.08,
+     "grad": 130.98
+    },
+    "16": {
+     "coefficients": 9.4,
+     "modes": 45.91,
+     "grad": 94.03
+    },
+    "32": {
+     "coefficients": 4.45,
+     "modes": 26.91,
+     "grad": 66.68
+    },
+    "64": {
+     "coefficients": 3.55,
+     "modes": 21.3,
+     "grad": 52.0
+    },
+    "128": {
+     "coefficients": 2.07,
+     "modes": 17.58,
+     "grad": 44.11
+    },
+    "256": {
+     "coefficients": 2.12,
+     "modes": 15.97,
+     "grad": 42.99
+    },
+    "512": {
+     "coefficients": 1.18,
+     "modes": 14.61,
+     "grad": 39.06
+    },
+    "1024": {
+     "coefficients": 0.69,
+     "modes": 13.76,
+     "grad": 36.96
+    },
+    "2048": {
+     "coefficients": 0.58,
+     "modes": 11.94,
+     "grad": 35.76
+    }
+   }
+  },
+  "SEOBNRv5HM:model_5_gpr_ladder_12k": {
+   "us_per_system": {
+    "1": {
+     "coefficients": 130.81,
+     "modes": 298.31,
+     "grad": 619.74
+    },
+    "2": {
+     "coefficients": 88.2,
+     "modes": 235.85,
+     "grad": 441.86
+    },
+    "4": {
+     "coefficients": 56.1,
+     "modes": 125.41,
+     "grad": 233.49
+    },
+    "8": {
+     "coefficients": 24.87,
+     "modes": 73.68,
+     "grad": 141.33
+    },
+    "16": {
+     "coefficients": 14.08,
+     "modes": 47.71,
+     "grad": 97.79
+    },
+    "32": {
+     "coefficients": 5.87,
+     "modes": 27.48,
+     "grad": 67.24
+    },
+    "64": {
+     "coefficients": 4.29,
+     "modes": 22.17,
+     "grad": 52.5
+    },
+    "128": {
+     "coefficients": 3.42,
+     "modes": 18.48,
+     "grad": 45.65
+    },
+    "256": {
+     "coefficients": 2.52,
+     "modes": 16.39,
+     "grad": 42.99
+    },
+    "512": {
+     "coefficients": 1.39,
+     "modes": 14.94,
+     "grad": 40.48
+    },
+    "1024": {
+     "coefficients": 1.16,
+     "modes": 12.39,
+     "grad": 36.44
+    },
+    "2048": {
+     "coefficients": 1.08,
+     "modes": 12.4,
+     "grad": 38.52
+    },
+    "4096": {
+     "coefficients": 1.06,
+     "modes": 12.45,
+     "grad": 37.5
+    }
+   }
+  },
+  "SEOBNRv5HM:model_5_gpr_ladder_24k": {
+   "us_per_system": {
+    "1": {
+     "coefficients": 249.61,
+     "modes": 359.02,
+     "grad": 694.48
+    },
+    "2": {
+     "coefficients": 114.24,
+     "modes": 256.05,
+     "grad": 478.28
+    },
+    "4": {
+     "coefficients": 67.31,
+     "modes": 134.64,
+     "grad": 253.02
+    },
+    "8": {
+     "coefficients": 27.93,
+     "modes": 83.27,
+     "grad": 149.46
+    },
+    "16": {
+     "coefficients": 15.2,
+     "modes": 52.7,
+     "grad": 106.37
+    },
+    "32": {
+     "coefficients": 8.3,
+     "modes": 30.31,
+     "grad": 71.59
+    },
+    "64": {
+     "coefficients": 6.34,
+     "modes": 23.31,
+     "grad": 55.0
+    },
+    "128": {
+     "coefficients": 5.25,
+     "modes": 20.25,
+     "grad": 49.37
+    },
+    "256": {
+     "coefficients": 4.09,
+     "modes": 17.79,
+     "grad": 48.31
+    },
+    "512": {
+     "coefficients": 2.88,
+     "modes": 15.7,
+     "grad": 41.64
+    },
+    "1024": {
+     "coefficients": 2.57,
+     "modes": 13.4,
+     "grad": 40.44
+    },
+    "2048": {
+     "coefficients": 2.47,
+     "modes": 13.38,
+     "grad": 40.74
+    },
+    "4096": {
+     "coefficients": 2.41,
+     "modes": 13.5,
+     "grad": 40.42
+    }
+   }
+  },
+  "SEOBNRv5HM:model_9_mlp_tuned_ladder_24k": {
+   "us_per_system": {
+    "1": {
+     "coefficients": 622.94,
+     "modes": 787.41,
+     "grad": 1412.67
+    },
+    "2": {
+     "coefficients": 505.86,
+     "modes": 633.01,
+     "grad": 1287.23
+    },
+    "4": {
+     "coefficients": 253.65,
+     "modes": 324.38,
+     "grad": 642.31
+    },
+    "8": {
+     "coefficients": 127.81,
+     "modes": 177.21,
+     "grad": 342.62
+    },
+    "16": {
+     "coefficients": 63.91,
+     "modes": 99.38,
+     "grad": 203.12
+    },
+    "32": {
+     "coefficients": 32.28,
+     "modes": 52.75,
+     "grad": 119.67
+    },
+    "64": {
+     "coefficients": 16.6,
+     "modes": 33.82,
+     "grad": 78.37
+    },
+    "128": {
+     "coefficients": 8.7,
+     "modes": 23.62,
+     "grad": 58.64
+    },
+    "256": {
+     "coefficients": 4.47,
+     "modes": 18.23,
+     "grad": 44.78
+    },
+    "512": {
+     "coefficients": 3.0,
+     "modes": 16.36,
+     "grad": 40.83
+    },
+    "1024": {
+     "coefficients": 2.58,
+     "modes": 15.62,
+     "grad": 39.02
+    },
+    "2048": {
+     "coefficients": 1.63,
+     "modes": 12.68,
+     "grad": 37.76
+    },
+    "4096": {
+     "coefficients": 1.26,
+     "modes": 12.42,
+     "grad": 36.44
+    }
+   }
+  },
+  "IMRPhenomTHM:model_0_default_ladder_6k": {
+   "us_per_system": {
+    "1": {
+     "coefficients": 165.11,
+     "modes": 300.51,
+     "grad": 574.89
+    },
+    "2": {
+     "coefficients": 78.49,
+     "modes": 195.63,
+     "grad": 356.65
+    },
+    "4": {
+     "coefficients": 31.69,
+     "modes": 109.08,
+     "grad": 192.21
+    },
+    "8": {
+     "coefficients": 22.9,
+     "modes": 65.33,
+     "grad": 118.15
+    },
+    "16": {
+     "coefficients": 9.33,
+     "modes": 35.46,
+     "grad": 77.47
+    },
+    "32": {
+     "coefficients": 5.5,
+     "modes": 22.29,
+     "grad": 53.17
+    },
+    "64": {
+     "coefficients": 4.3,
+     "modes": 17.36,
+     "grad": 41.79
+    },
+    "128": {
+     "coefficients": 2.03,
+     "modes": 14.02,
+     "grad": 41.82
+    },
+    "256": {
+     "coefficients": 1.95,
+     "modes": 13.27,
+     "grad": 30.82
+    },
+    "512": {
+     "coefficients": 1.14,
+     "modes": 11.57,
+     "grad": 29.09
+    },
+    "1024": {
+     "coefficients": 0.72,
+     "modes": 10.9,
+     "grad": 23.21
+    },
+    "2048": {
+     "coefficients": 0.61,
+     "modes": 9.33,
+     "grad": 23.09
+    },
+    "4096": {
+     "coefficients": 0.58,
+     "modes": 9.32,
+     "grad": 23.02
+    }
+   }
+  },
+  "IMRPhenomTHM:model_0_default_ladder_12k": {
+   "us_per_system": {
+    "1": {
+     "coefficients": 132.32,
+     "modes": 351.08,
+     "grad": 604.72
+    },
+    "2": {
+     "coefficients": 94.15,
+     "modes": 222.1,
+     "grad": 414.4
+    },
+    "4": {
+     "coefficients": 40.99,
+     "modes": 112.38,
+     "grad": 213.24
+    },
+    "8": {
+     "coefficients": 29.09,
+     "modes": 70.03,
+     "grad": 135.38
+    },
+    "16": {
+     "coefficients": 15.37,
+     "modes": 43.85,
+     "grad": 82.85
+    },
+    "32": {
+     "coefficients": 8.07,
+     "modes": 23.6,
+     "grad": 56.05
+    },
+    "64": {
+     "coefficients": 4.83,
+     "modes": 18.03,
+     "grad": 44.35
+    },
+    "128": {
+     "coefficients": 3.38,
+     "modes": 15.02,
+     "grad": 43.56
+    },
+    "256": {
+     "coefficients": 2.37,
+     "modes": 13.63,
+     "grad": 32.05
+    },
+    "512": {
+     "coefficients": 1.62,
+     "modes": 12.23,
+     "grad": 29.02
+    },
+    "1024": {
+     "coefficients": 1.23,
+     "modes": 11.49,
+     "grad": 24.66
+    },
+    "2048": {
+     "coefficients": 1.15,
+     "modes": 9.8,
+     "grad": 24.5
+    },
+    "4096": {
+     "coefficients": 1.11,
+     "modes": 9.84,
+     "grad": 24.4
+    }
+   }
+  },
+  "IMRPhenomTHM:model_0_default_ladder_24k": {
+   "us_per_system": {
+    "1": {
+     "coefficients": 188.26,
+     "modes": 368.93,
+     "grad": 655.21
+    },
+    "2": {
+     "coefficients": 115.0,
+     "modes": 222.54,
+     "grad": 438.68
+    },
+    "4": {
+     "coefficients": 60.11,
+     "modes": 123.7,
+     "grad": 238.85
+    },
+    "8": {
+     "coefficients": 32.34,
+     "modes": 71.89,
+     "grad": 140.37
+    },
+    "16": {
+     "coefficients": 17.37,
+     "modes": 40.9,
+     "grad": 91.41
+    },
+    "32": {
+     "coefficients": 9.51,
+     "modes": 24.77,
+     "grad": 61.52
+    },
+    "64": {
+     "coefficients": 6.14,
+     "modes": 19.19,
+     "grad": 47.45
+    },
+    "128": {
+     "coefficients": 5.22,
+     "modes": 16.79,
+     "grad": 48.41
+    },
+    "256": {
+     "coefficients": 3.96,
+     "modes": 14.99,
+     "grad": 36.99
+    },
+    "512": {
+     "coefficients": 3.03,
+     "modes": 13.46,
+     "grad": 30.19
+    },
+    "1024": {
+     "coefficients": 2.72,
+     "modes": 12.75,
+     "grad": 28.37
+    },
+    "2048": {
+     "coefficients": 2.63,
+     "modes": 12.55,
+     "grad": 28.04
+    },
+    "4096": {
+     "coefficients": 2.6,
+     "modes": 10.95,
+     "grad": 27.96
+    }
+   }
+  },
+  "IMRPhenomTHM:model_5_gpr_ladder_6k": {
+   "us_per_system": {
+    "1": {
+     "coefficients": 141.45,
+     "modes": 294.53,
+     "grad": 513.64
+    },
+    "2": {
+     "coefficients": 56.96,
+     "modes": 197.57,
+     "grad": 369.98
+    },
+    "4": {
+     "coefficients": 34.68,
+     "modes": 95.82,
+     "grad": 217.54
+    },
+    "8": {
+     "coefficients": 17.56,
+     "modes": 67.72,
+     "grad": 119.44
+    },
+    "16": {
+     "coefficients": 7.61,
+     "modes": 39.98,
+     "grad": 81.75
+    },
+    "32": {
+     "coefficients": 5.1,
+     "modes": 21.85,
+     "grad": 56.26
+    },
+    "64": {
+     "coefficients": 4.28,
+     "modes": 17.74,
+     "grad": 44.02
+    },
+    "128": {
+     "coefficients": 2.37,
+     "modes": 14.43,
+     "grad": 42.06
+    },
+    "256": {
+     "coefficients": 1.9,
+     "modes": 13.3,
+     "grad": 30.87
+    },
+    "512": {
+     "coefficients": 0.97,
+     "modes": 11.58,
+     "grad": 28.99
+    },
+    "1024": {
+     "coefficients": 0.72,
+     "modes": 10.92,
+     "grad": 23.1
+    },
+    "2048": {
+     "coefficients": 0.66,
+     "modes": 9.44,
+     "grad": 22.93
+    },
+    "4096": {
+     "coefficients": 0.6,
+     "modes": 9.31,
+     "grad": 22.84
+    }
+   }
+  },
+  "IMRPhenomTHM:model_5_gpr_ladder_12k": {
+   "us_per_system": {
+    "1": {
+     "coefficients": 151.98,
+     "modes": 294.86,
+     "grad": 575.06
+    },
+    "2": {
+     "coefficients": 82.16,
+     "modes": 198.84,
+     "grad": 389.84
+    },
+    "4": {
+     "coefficients": 46.98,
+     "modes": 115.39,
+     "grad": 212.76
+    },
+    "8": {
+     "coefficients": 25.52,
+     "modes": 64.29,
+     "grad": 127.69
+    },
+    "16": {
+     "coefficients": 13.11,
+     "modes": 39.3,
+     "grad": 80.82
+    },
+    "32": {
+     "coefficients": 6.89,
+     "modes": 23.09,
+     "grad": 55.18
+    },
+    "64": {
+     "coefficients": 4.68,
+     "modes": 17.74,
+     "grad": 43.74
+    },
+    "128": {
+     "coefficients": 3.28,
+     "modes": 14.81,
+     "grad": 43.7
+    },
+    "256": {
+     "coefficients": 2.34,
+     "modes": 13.58,
+     "grad": 31.98
+    },
+    "512": {
+     "coefficients": 1.75,
+     "modes": 12.27,
+     "grad": 26.5
+    },
+    "1024": {
+     "coefficients": 1.3,
+     "modes": 9.91,
+     "grad": 24.36
+    },
+    "2048": {
+     "coefficients": 1.17,
+     "modes": 11.21,
+     "grad": 24.13
+    },
+    "4096": {
+     "coefficients": 1.14,
+     "modes": 9.84,
+     "grad": 24.16
+    }
+   }
+  },
+  "IMRPhenomTHM:model_5_gpr_ladder_24k": {
+   "us_per_system": {
+    "1": {
+     "coefficients": 231.18,
+     "modes": 349.49,
+     "grad": 647.75
+    },
+    "2": {
+     "coefficients": 129.44,
+     "modes": 237.02,
+     "grad": 447.3
+    },
+    "4": {
+     "coefficients": 69.31,
+     "modes": 123.93,
+     "grad": 234.68
+    },
+    "8": {
+     "coefficients": 33.88,
+     "modes": 73.13,
+     "grad": 141.74
+    },
+    "16": {
+     "coefficients": 16.77,
+     "modes": 42.22,
+     "grad": 88.77
+    },
+    "32": {
+     "coefficients": 8.57,
+     "modes": 24.73,
+     "grad": 60.08
+    },
+    "64": {
+     "coefficients": 6.01,
+     "modes": 19.34,
+     "grad": 46.99
+    },
+    "128": {
+     "coefficients": 5.27,
+     "modes": 16.72,
+     "grad": 46.89
+    },
+    "256": {
+     "coefficients": 3.97,
+     "modes": 15.02,
+     "grad": 33.31
+    },
+    "512": {
+     "coefficients": 3.08,
+     "modes": 13.41,
+     "grad": 29.79
+    },
+    "1024": {
+     "coefficients": 2.77,
+     "modes": 12.79,
+     "grad": 26.81
+    },
+    "2048": {
+     "coefficients": 2.69,
+     "modes": 12.41,
+     "grad": 26.82
+    },
+    "4096": {
+     "coefficients": 2.56,
+     "modes": 10.95,
+     "grad": 26.72
+    }
+   }
+  },
+  "IMRPhenomTHM:model_9_mlp_tuned_ladder_24k": {
+   "us_per_system": {
+    "1": {
+     "coefficients": 495.25,
+     "modes": 626.89,
+     "grad": 1128.54
+    },
+    "2": {
+     "coefficients": 373.29,
+     "modes": 485.06,
+     "grad": 968.78
+    },
+    "4": {
+     "coefficients": 185.29,
+     "modes": 248.41,
+     "grad": 496.55
+    },
+    "8": {
+     "coefficients": 97.72,
+     "modes": 139.63,
+     "grad": 265.98
+    },
+    "16": {
+     "coefficients": 48.22,
+     "modes": 73.38,
+     "grad": 152.52
+    },
+    "32": {
+     "coefficients": 23.9,
+     "modes": 40.52,
+     "grad": 91.42
+    },
+    "64": {
+     "coefficients": 12.42,
+     "modes": 25.41,
+     "grad": 60.7
+    },
+    "128": {
+     "coefficients": 6.54,
+     "modes": 18.01,
+     "grad": 50.95
+    },
+    "256": {
+     "coefficients": 2.92,
+     "modes": 14.42,
+     "grad": 33.89
+    },
+    "512": {
+     "coefficients": 1.92,
+     "modes": 12.58,
+     "grad": 31.18
+    },
+    "1024": {
+     "coefficients": 1.6,
+     "modes": 10.74,
+     "grad": 24.85
+    },
+    "2048": {
+     "coefficients": 1.21,
+     "modes": 9.74,
+     "grad": 23.49
+    },
+    "4096": {
+     "coefficients": 0.77,
+     "modes": 9.49,
+     "grad": 23.11
+    }
+   }
+  },
+  "TEOBResumS:model_0_default_ladder_6k": {
+   "us_per_system": {
+    "1": {
+     "coefficients": 118.01,
+     "modes": 402.97,
+     "grad": 773.56
+    },
+    "2": {
+     "coefficients": 106.69,
+     "modes": 254.09,
+     "grad": 490.6
+    },
+    "4": {
+     "coefficients": 42.15,
+     "modes": 138.87,
+     "grad": 259.4
+    },
+    "8": {
+     "coefficients": 19.67,
+     "modes": 89.11,
+     "grad": 157.26
+    },
+    "16": {
+     "coefficients": 10.39,
+     "modes": 49.66,
+     "grad": 106.57
+    },
+    "32": {
+     "coefficients": 7.27,
+     "modes": 30.8,
+     "grad": 74.34
+    },
+    "64": {
+     "coefficients": 3.97,
+     "modes": 23.87,
+     "grad": 56.7
+    },
+    "128": {
+     "coefficients": 2.5,
+     "modes": 20.45,
+     "grad": 58.96
+    },
+    "256": {
+     "coefficients": 1.69,
+     "modes": 18.24,
+     "grad": 47.73
+    },
+    "512": {
+     "coefficients": 1.27,
+     "modes": 16.05,
+     "grad": 45.53
+    },
+    "1024": {
+     "coefficients": 1.03,
+     "modes": 13.74,
+     "grad": 41.16
+    },
+    "2048": {
+     "coefficients": 0.92,
+     "modes": 13.73,
+     "grad": 40.25
+    },
+    "4096": {
+     "coefficients": 0.88,
+     "modes": 13.69,
+     "grad": 41.01
+    }
+   }
+  },
+  "TEOBResumS:model_0_default_ladder_12k": {
+   "us_per_system": {
+    "1": {
+     "coefficients": 185.55,
+     "modes": 420.53,
+     "grad": 817.02
+    },
+    "2": {
+     "coefficients": 101.0,
+     "modes": 270.01,
+     "grad": 546.28
+    },
+    "4": {
+     "coefficients": 63.81,
+     "modes": 149.26,
+     "grad": 285.53
+    },
+    "8": {
+     "coefficients": 31.74,
+     "modes": 91.26,
+     "grad": 174.97
+    },
+    "16": {
+     "coefficients": 13.56,
+     "modes": 53.43,
+     "grad": 115.35
+    },
+    "32": {
+     "coefficients": 8.36,
+     "modes": 33.98,
+     "grad": 80.91
+    },
+    "64": {
+     "coefficients": 6.86,
+     "modes": 26.1,
+     "grad": 61.81
+    },
+    "128": {
+     "coefficients": 3.73,
+     "modes": 21.49,
+     "grad": 62.11
+    },
+    "256": {
+     "coefficients": 3.59,
+     "modes": 19.96,
+     "grad": 49.47
+    },
+    "512": {
+     "coefficients": 2.75,
+     "modes": 17.86,
+     "grad": 48.34
+    },
+    "1024": {
+     "coefficients": 2.24,
+     "modes": 14.59,
+     "grad": 42.57
+    },
+    "2048": {
+     "coefficients": 2.07,
+     "modes": 14.57,
+     "grad": 43.61
+    },
+    "4096": {
+     "coefficients": 2.02,
+     "modes": 14.52,
+     "grad": 41.29
+    }
+   }
+  },
+  "TEOBResumS:model_0_default_ladder_24k": {
+   "us_per_system": {
+    "1": {
+     "coefficients": 252.32,
+     "modes": 489.92,
+     "grad": 941.39
+    },
+    "2": {
+     "coefficients": 154.12,
+     "modes": 304.94,
+     "grad": 615.77
+    },
+    "4": {
+     "coefficients": 82.52,
+     "modes": 165.35,
+     "grad": 319.47
+    },
+    "8": {
+     "coefficients": 41.18,
+     "modes": 101.25,
+     "grad": 190.11
+    },
+    "16": {
+     "coefficients": 20.71,
+     "modes": 57.63,
+     "grad": 126.72
+    },
+    "32": {
+     "coefficients": 12.93,
+     "modes": 37.38,
+     "grad": 91.73
+    },
+    "64": {
+     "coefficients": 11.38,
+     "modes": 31.28,
+     "grad": 69.47
+    },
+    "128": {
+     "coefficients": 7.96,
+     "modes": 25.77,
+     "grad": 67.57
+    },
+    "256": {
+     "coefficients": 5.18,
+     "modes": 22.09,
+     "grad": 57.99
+    },
+    "512": {
+     "coefficients": 5.35,
+     "modes": 20.53,
+     "grad": 54.21
+    },
+    "1024": {
+     "coefficients": 4.34,
+     "modes": 17.42,
+     "grad": 48.43
+    },
+    "2048": {
+     "coefficients": 4.01,
+     "modes": 16.36,
+     "grad": 48.35
+    },
+    "4096": {
+     "coefficients": 3.94,
+     "modes": 16.24,
+     "grad": 47.14
+    }
+   }
+  },
+  "TEOBResumS:model_5_gpr_ladder_6k": {
+   "us_per_system": {
+    "1": {
+     "coefficients": 133.09,
+     "modes": 390.72,
+     "grad": 751.74
+    },
+    "2": {
+     "coefficients": 82.08,
+     "modes": 261.87,
+     "grad": 495.36
+    },
+    "4": {
+     "coefficients": 46.56,
+     "modes": 138.63,
+     "grad": 258.91
+    },
+    "8": {
+     "coefficients": 20.77,
+     "modes": 85.27,
+     "grad": 159.59
+    },
+    "16": {
+     "coefficients": 10.4,
+     "modes": 49.65,
+     "grad": 106.12
+    },
+    "32": {
+     "coefficients": 7.53,
+     "modes": 31.95,
+     "grad": 77.12
+    },
+    "64": {
+     "coefficients": 4.42,
+     "modes": 24.04,
+     "grad": 57.49
+    },
+    "128": {
+     "coefficients": 2.63,
+     "modes": 20.44,
+     "grad": 58.36
+    },
+    "256": {
+     "coefficients": 1.86,
+     "modes": 18.36,
+     "grad": 49.78
+    },
+    "512": {
+     "coefficients": 1.23,
+     "modes": 16.66,
+     "grad": 45.7
+    },
+    "1024": {
+     "coefficients": 1.05,
+     "modes": 16.0,
+     "grad": 40.71
+    },
+    "2048": {
+     "coefficients": 0.93,
+     "modes": 13.83,
+     "grad": 41.55
+    },
+    "4096": {
+     "coefficients": 0.89,
+     "modes": 13.72,
+     "grad": 39.37
+    }
+   }
+  },
+  "TEOBResumS:model_5_gpr_ladder_12k": {
+   "us_per_system": {
+    "1": {
+     "coefficients": 213.49,
+     "modes": 426.37,
+     "grad": 800.87
+    },
+    "2": {
+     "coefficients": 121.3,
+     "modes": 261.34,
+     "grad": 530.15
+    },
+    "4": {
+     "coefficients": 61.74,
+     "modes": 150.17,
+     "grad": 285.58
+    },
+    "8": {
+     "coefficients": 26.34,
+     "modes": 92.09,
+     "grad": 171.14
+    },
+    "16": {
+     "coefficients": 14.1,
+     "modes": 52.46,
+     "grad": 113.04
+    },
+    "32": {
+     "coefficients": 8.31,
+     "modes": 33.84,
+     "grad": 79.77
+    },
+    "64": {
+     "coefficients": 7.28,
+     "modes": 26.84,
+     "grad": 59.89
+    },
+    "128": {
+     "coefficients": 3.76,
+     "modes": 21.87,
+     "grad": 61.04
+    },
+    "256": {
+     "coefficients": 3.71,
+     "modes": 19.97,
+     "grad": 51.34
+    },
+    "512": {
+     "coefficients": 2.69,
+     "modes": 17.87,
+     "grad": 47.75
+    },
+    "1024": {
+     "coefficients": 2.28,
+     "modes": 14.73,
+     "grad": 42.79
+    },
+    "2048": {
+     "coefficients": 2.09,
+     "modes": 14.69,
+     "grad": 41.15
+    },
+    "4096": {
+     "coefficients": 2.02,
+     "modes": 14.57,
+     "grad": 43.07
+    }
+   }
+  },
+  "TEOBResumS:model_5_gpr_ladder_24k": {
+   "us_per_system": {
+    "1": {
+     "coefficients": 275.27,
+     "modes": 500.24,
+     "grad": 922.85
+    },
+    "2": {
+     "coefficients": 149.78,
+     "modes": 301.86,
+     "grad": 611.9
+    },
+    "4": {
+     "coefficients": 76.96,
+     "modes": 163.09,
+     "grad": 326.76
+    },
+    "8": {
+     "coefficients": 38.81,
+     "modes": 102.48,
+     "grad": 191.13
+    },
+    "16": {
+     "coefficients": 22.5,
+     "modes": 61.58,
+     "grad": 124.56
+    },
+    "32": {
+     "coefficients": 13.16,
+     "modes": 38.39,
+     "grad": 87.79
+    },
+    "64": {
+     "coefficients": 11.18,
+     "modes": 30.88,
+     "grad": 67.49
+    },
+    "128": {
+     "coefficients": 7.93,
+     "modes": 25.62,
+     "grad": 68.06
+    },
+    "256": {
+     "coefficients": 5.15,
+     "modes": 21.43,
+     "grad": 57.65
+    },
+    "512": {
+     "coefficients": 5.29,
+     "modes": 20.51,
+     "grad": 52.25
+    },
+    "1024": {
+     "coefficients": 4.36,
+     "modes": 19.04,
+     "grad": 47.08
+    },
+    "2048": {
+     "coefficients": 4.03,
+     "modes": 16.33,
+     "grad": 46.03
+    },
+    "4096": {
+     "coefficients": 3.85,
+     "modes": 16.33,
+     "grad": 46.99
+    }
+   }
+  },
+  "TEOBResumS:model_9_mlp_tuned_ladder_24k": {
+   "us_per_system": {
+    "1": {
+     "coefficients": 659.7,
+     "modes": 847.07,
+     "grad": 1564.05
+    },
+    "2": {
+     "coefficients": 521.53,
+     "modes": 670.31,
+     "grad": 1359.59
+    },
+    "4": {
+     "coefficients": 249.85,
+     "modes": 338.62,
+     "grad": 687.57
+    },
+    "8": {
+     "coefficients": 127.68,
+     "modes": 196.51,
+     "grad": 373.94
+    },
+    "16": {
+     "coefficients": 63.17,
+     "modes": 101.51,
+     "grad": 210.65
+    },
+    "32": {
+     "coefficients": 32.66,
+     "modes": 56.81,
+     "grad": 128.78
+    },
+    "64": {
+     "coefficients": 16.49,
+     "modes": 36.28,
+     "grad": 82.65
+    },
+    "128": {
+     "coefficients": 8.69,
+     "modes": 26.45,
+     "grad": 71.73
+    },
+    "256": {
+     "coefficients": 4.47,
+     "modes": 20.81,
+     "grad": 50.53
+    },
+    "512": {
+     "coefficients": 3.03,
+     "modes": 18.3,
+     "grad": 47.92
+    },
+    "1024": {
+     "coefficients": 2.69,
+     "modes": 17.48,
+     "grad": 43.86
+    },
+    "2048": {
+     "coefficients": 1.68,
+     "modes": 14.25,
+     "grad": 40.22
+    },
+    "4096": {
+     "coefficients": 1.31,
+     "modes": 13.89,
+     "grad": 41.58
+    }
+   }
+  },
+  "NRHybSur3dq8:model_0_default_ladder_6k": {
+   "us_per_system": {
+    "1": {
+     "coefficients": 126.44,
+     "modes": 438.85,
+     "grad": 844.83
+    },
+    "2": {
+     "coefficients": 94.67,
+     "modes": 266.85,
+     "grad": 514.03
+    },
+    "4": {
+     "coefficients": 52.25,
+     "modes": 151.73,
+     "grad": 269.21
+    },
+    "8": {
+     "coefficients": 21.72,
+     "modes": 94.67,
+     "grad": 167.34
+    },
+    "16": {
+     "coefficients": 12.96,
+     "modes": 52.15,
+     "grad": 110.32
+    },
+    "32": {
+     "coefficients": 5.79,
+     "modes": 32.52,
+     "grad": 77.07
+    },
+    "64": {
+     "coefficients": 3.76,
+     "modes": 23.71,
+     "grad": 57.18
+    },
+    "128": {
+     "coefficients": 2.63,
+     "modes": 21.79,
+     "grad": 51.53
+    },
+    "256": {
+     "coefficients": 2.07,
+     "modes": 19.25,
+     "grad": 47.58
+    },
+    "512": {
+     "coefficients": 1.39,
+     "modes": 17.51,
+     "grad": 47.84
+    },
+    "1024": {
+     "coefficients": 1.2,
+     "modes": 14.46,
+     "grad": 42.52
+    },
+    "2048": {
+     "coefficients": 1.09,
+     "modes": 14.5,
+     "grad": 42.26
+    },
+    "4096": {
+     "coefficients": 1.06,
+     "modes": 14.46,
+     "grad": 39.57
+    }
+   }
+  },
+  "NRHybSur3dq8:model_0_default_ladder_12k": {
+   "us_per_system": {
+    "1": {
+     "coefficients": 200.58,
+     "modes": 480.36,
+     "grad": 921.64
+    },
+    "2": {
+     "coefficients": 131.55,
+     "modes": 281.33,
+     "grad": 580.28
+    },
+    "4": {
+     "coefficients": 65.17,
+     "modes": 153.11,
+     "grad": 311.1
+    },
+    "8": {
+     "coefficients": 33.12,
+     "modes": 102.98,
+     "grad": 184.2
+    },
+    "16": {
+     "coefficients": 15.26,
+     "modes": 55.16,
+     "grad": 117.04
+    },
+    "32": {
+     "coefficients": 8.1,
+     "modes": 35.55,
+     "grad": 82.25
+    },
+    "64": {
+     "coefficients": 6.46,
+     "modes": 25.87,
+     "grad": 60.3
+    },
+    "128": {
+     "coefficients": 4.09,
+     "modes": 22.85,
+     "grad": 54.06
+    },
+    "256": {
+     "coefficients": 3.62,
+     "modes": 20.62,
+     "grad": 53.82
+    },
+    "512": {
+     "coefficients": 2.83,
+     "modes": 18.62,
+     "grad": 50.47
+    },
+    "1024": {
+     "coefficients": 2.58,
+     "modes": 18.01,
+     "grad": 44.7
+    },
+    "2048": {
+     "coefficients": 2.49,
+     "modes": 15.52,
+     "grad": 44.61
+    },
+    "4096": {
+     "coefficients": 2.44,
+     "modes": 15.48,
+     "grad": 44.83
+    }
+   }
+  },
+  "NRHybSur3dq8:model_0_default_ladder_24k": {
+   "us_per_system": {
+    "1": {
+     "coefficients": 306.85,
+     "modes": 567.93,
+     "grad": 1072.01
+    },
+    "2": {
+     "coefficients": 172.92,
+     "modes": 321.34,
+     "grad": 673.32
+    },
+    "4": {
+     "coefficients": 86.18,
+     "modes": 177.25,
+     "grad": 344.83
+    },
+    "8": {
+     "coefficients": 45.18,
+     "modes": 114.02,
+     "grad": 210.63
+    },
+    "16": {
+     "coefficients": 21.41,
+     "modes": 61.87,
+     "grad": 132.59
+    },
+    "32": {
+     "coefficients": 12.49,
+     "modes": 38.81,
+     "grad": 89.99
+    },
+    "64": {
+     "coefficients": 9.57,
+     "modes": 28.96,
+     "grad": 68.02
+    },
+    "128": {
+     "coefficients": 7.31,
+     "modes": 26.49,
+     "grad": 61.56
+    },
+    "256": {
+     "coefficients": 6.56,
+     "modes": 23.6,
+     "grad": 62.11
+    },
+    "512": {
+     "coefficients": 5.22,
+     "modes": 21.05,
+     "grad": 56.03
+    },
+    "1024": {
+     "coefficients": 4.99,
+     "modes": 17.55,
+     "grad": 49.77
+    },
+    "2048": {
+     "coefficients": 5.05,
+     "modes": 17.78,
+     "grad": 50.23
+    },
+    "4096": {
+     "coefficients": 4.78,
+     "modes": 17.55,
+     "grad": 49.99
+    }
+   }
+  },
+  "NRHybSur3dq8:model_5_gpr_ladder_6k": {
+   "us_per_system": {
+    "1": {
+     "coefficients": 133.92,
+     "modes": 428.43,
+     "grad": 805.25
+    },
+    "2": {
+     "coefficients": 89.98,
+     "modes": 263.62,
+     "grad": 511.25
+    },
+    "4": {
+     "coefficients": 44.25,
+     "modes": 146.84,
+     "grad": 276.27
+    },
+    "8": {
+     "coefficients": 28.47,
+     "modes": 94.79,
+     "grad": 168.86
+    },
+    "16": {
+     "coefficients": 14.37,
+     "modes": 55.91,
+     "grad": 111.43
+    },
+    "32": {
+     "coefficients": 7.23,
+     "modes": 32.71,
+     "grad": 79.47
+    },
+    "64": {
+     "coefficients": 4.31,
+     "modes": 24.14,
+     "grad": 57.57
+    },
+    "128": {
+     "coefficients": 2.7,
+     "modes": 21.71,
+     "grad": 50.86
+    },
+    "256": {
+     "coefficients": 1.86,
+     "modes": 19.31,
+     "grad": 48.01
+    },
+    "512": {
+     "coefficients": 1.32,
+     "modes": 17.44,
+     "grad": 47.73
+    },
+    "1024": {
+     "coefficients": 1.18,
+     "modes": 14.57,
+     "grad": 42.19
+    },
+    "2048": {
+     "coefficients": 1.09,
+     "modes": 14.6,
+     "grad": 42.09
+    },
+    "4096": {
+     "coefficients": 1.05,
+     "modes": 14.51,
+     "grad": 39.48
+    }
+   }
+  },
+  "NRHybSur3dq8:model_5_gpr_ladder_12k": {
+   "us_per_system": {
+    "1": {
+     "coefficients": 240.6,
+     "modes": 503.69,
+     "grad": 915.66
+    },
+    "2": {
+     "coefficients": 124.32,
+     "modes": 278.33,
+     "grad": 568.81
+    },
+    "4": {
+     "coefficients": 55.59,
+     "modes": 157.22,
+     "grad": 307.34
+    },
+    "8": {
+     "coefficients": 33.79,
+     "modes": 103.24,
+     "grad": 181.31
+    },
+    "16": {
+     "coefficients": 14.5,
+     "modes": 55.71,
+     "grad": 120.32
+    },
+    "32": {
+     "coefficients": 9.49,
+     "modes": 34.54,
+     "grad": 81.06
+    },
+    "64": {
+     "coefficients": 6.25,
+     "modes": 25.53,
+     "grad": 59.41
+    },
+    "128": {
+     "coefficients": 3.85,
+     "modes": 22.82,
+     "grad": 53.2
+    },
+    "256": {
+     "coefficients": 3.65,
+     "modes": 20.57,
+     "grad": 49.61
+    },
+    "512": {
+     "coefficients": 2.8,
+     "modes": 18.6,
+     "grad": 50.02
+    },
+    "1024": {
+     "coefficients": 2.59,
+     "modes": 15.62,
+     "grad": 44.29
+    }
+   }
+  }
+ }
+}

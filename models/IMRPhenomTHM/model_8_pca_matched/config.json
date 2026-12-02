@@ -1,0 +1,40 @@
+{
+ "model": "IMRPhenomTHM",
+ "variant": "model_8_pca_matched",
+ "dataset": "GW_SBI_Ringdown/data/qedge_thm/IMRPhenomTHM_edge.h5",
+ "build": {
+  "n_basis": 1500,
+  "n_test": 300,
+  "representation": {
+   "name": "coorbital",
+   "pn_phase_order": 0.0,
+   "amp_pn": false
+  },
+  "reducer": {
+   "name": "pca",
+   "n": {
+    "A22": 34,
+    "P22": 20,
+    "Re_21": 92,
+    "Im_21": 68,
+    "Re_33": 68,
+    "Im_33": 54,
+    "Re_44": 69,
+    "Im_44": 85,
+    "Re_55": 83,
+    "Im_55": 77
+   },
+   "tol": null
+  },
+  "regressor": {
+   "name": "tps",
+   "degree": 3,
+   "smoothing": 0.0
+  },
+  "quality_filter": null,
+  "sampling": {
+   "name": "full"
+  }
+ },
+ "provenance": "IMRPhenomTHM_edge.h5: 5700 training of 6000, model IMRPhenomTHM, q_density=uniform"
+}

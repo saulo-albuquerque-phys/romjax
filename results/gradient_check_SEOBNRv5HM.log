@@ -1,0 +1,21 @@
+(1.20,+0.10,-0.20) d/dq   : |dh|/|h|     3.68  AD vs FD(sur) 8.0e-08  AD vs FD(model) 6.9e-02 / 6.3e-02  FD(model) steps differ 4.8e-02
+(1.20,+0.10,-0.20) d/dchi1: |dh|/|h|    12.58  AD vs FD(sur) 4.7e-07  AD vs FD(model) 5.1e-02 / 5.2e-02  FD(model) steps differ 6.0e-03
+(1.20,+0.10,-0.20) d/dchi2: |dh|/|h|     9.63  AD vs FD(sur) 2.8e-07  AD vs FD(model) 5.2e-02 / 5.2e-02  FD(model) steps differ 1.1e-02
+(2.50,+0.40,-0.20) d/dq   : |dh|/|h|     6.76  AD vs FD(sur) 2.0e-07  AD vs FD(model) 7.3e-02 / 7.0e-02  FD(model) steps differ 1.3e-02
+(2.50,+0.40,-0.20) d/dchi1: |dh|/|h|    23.29  AD vs FD(sur) 1.6e-06  AD vs FD(model) 5.5e-02 / 5.5e-02  FD(model) steps differ 9.7e-03
+(2.50,+0.40,-0.20) d/dchi2: |dh|/|h|     6.15  AD vs FD(sur) 1.3e-07  AD vs FD(model) 5.7e-02 / 6.4e-02  FD(model) steps differ 2.6e-02
+(4.00,-0.50,+0.30) d/dq   : |dh|/|h|     2.29  AD vs FD(sur) 3.1e-08  AD vs FD(model) 7.2e-02 / 7.7e-02  FD(model) steps differ 1.8e-02
+(4.00,-0.50,+0.30) d/dchi1: |dh|/|h|    23.27  AD vs FD(sur) 1.9e-06  AD vs FD(model) 5.3e-02 / 5.1e-02  FD(model) steps differ 1.3e-02
+(4.00,-0.50,+0.30) d/dchi2: |dh|/|h|     3.67  AD vs FD(sur) 3.9e-08  AD vs FD(model) 5.3e-02 / 5.5e-02  FD(model) steps differ 9.2e-03
+(6.00,+0.60,+0.60) d/dq   : |dh|/|h|     5.58  AD vs FD(sur) 1.5e-07  AD vs FD(model) 7.1e-02 / 7.2e-02  FD(model) steps differ 9.0e-03
+(6.00,+0.60,+0.60) d/dchi1: |dh|/|h|    53.14  AD vs FD(sur) 8.8e-06  AD vs FD(model) 1.0e-01 / 5.1e-02  FD(model) steps differ 8.0e-02
+(6.00,+0.60,+0.60) d/dchi2: |dh|/|h|     4.44  AD vs FD(sur) 7.8e-08  AD vs FD(model) 5.3e-02 / 3.5e-01  FD(model) steps differ 3.6e-01
+(7.50,-0.30,-0.70) d/dq   : |dh|/|h|     2.54  AD vs FD(sur) 3.8e-08  AD vs FD(model) 6.3e-02 / 7.3e-02  FD(model) steps differ 2.6e-02
+(7.50,-0.30,-0.70) d/dchi1: |dh|/|h|    33.62  AD vs FD(sur) 4.2e-06  AD vs FD(model) 6.0e-02 / 4.8e-02  FD(model) steps differ 3.7e-02
+(7.50,-0.30,-0.70) d/dchi2: |dh|/|h|     2.72  AD vs FD(sur) 6.9e-08  AD vs FD(model) 5.1e-02 / 5.6e-02  FD(model) steps differ 4.4e-02
+(5.00,+0.48,-0.60) d/dq   : |dh|/|h|     6.02  AD vs FD(sur) 1.7e-07  AD vs FD(model) 5.8e-02 / 7.9e-02  FD(model) steps differ 6.9e-02
+(5.00,+0.48,-0.60) d/dchi1: |dh|/|h|    41.26  AD vs FD(sur) 5.5e-06  AD vs FD(model) 6.7e-02 / 4.6e-02  FD(model) steps differ 4.1e-02
+(5.00,+0.48,-0.60) d/dchi2: |dh|/|h|     5.63  AD vs FD(sur) 1.9e-07  AD vs FD(model) 5.8e-02 / 4.6e-02  FD(model) steps differ 5.1e-02
+(5.00,+0.55,-0.60) d/dq   : |dh|/|h|     6.29  AD vs FD(sur) 1.8e-07  AD vs FD(model) 9.0e-02 / 9.3e-02  FD(model) steps differ 4.7e-03
+(5.00,+0.55,-0.60) d/dchi1: |dh|/|h|    40.61  AD vs FD(sur) 5.1e-06  AD vs FD(model) 7.0e-02 / 5.7e-02  FD(model) steps differ 4.5e-02
+(5.00,+0.55,-0.60) d/dchi2: |dh|/|h|     4.31  AD vs FD(sur) 2.9e-07  AD vs FD(model) 8.0e-02 / 6.2e-02  FD(model) steps differ 7.4e-02

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "romjax"
+version = "0.0.1"
+description = "Differentiable, GPU-ready JAX surrogates of time-domain gravitational-waveform models"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Saulo Albuquerque" },
+]
+dependencies = ["numpy", "scipy", "h5py", "jax"]
+
+[project.optional-dependencies]
+# waveform sources: install the ones you want to surrogate
+seobnr = ["pyseobnr"]
+nrsur = ["gwsurrogate"]
+teob = ["teobresums"]
+lal = ["lalsuite"]
+ml = ["optax"]
+# parameter estimation: nested sampling (blackjax) and the GMST of an event (bilby_cython)
+pe = ["blackjax>=1.6.2", "bilby_cython"]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

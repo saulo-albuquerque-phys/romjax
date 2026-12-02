@@ -1,0 +1,31 @@
+TEOBResumS / model_4_pca
+{"n_basis": 1500, "n_test": 300, "representation": {"name": "coorbital", "pn_phase_order": 0.0, "amp_pn": false}, "reducer": {"name": "pca", "n": null, "tol": 1e-12}, "regressor": {"name": "tps", "degree": 3, "smoothing": 0.0}, "quality_filter": "attachment", "sampling": {"name": "full"}}
+attachment filter on 6000 systems in 9 s: 311 excluded (5.2%)
+cache_version 3 | odd-m branch: R(mod 2pi) = 0.991, R(mod pi) = 0.971
+    basis A22   :   30 PCs
+    basis P22   :   22 PCs
+    basis Re_21 :   68 PCs
+    basis Im_21 :   77 PCs
+    basis Re_33 :   70 PCs
+    basis Im_33 :   78 PCs
+    basis Re_32 :  100 PCs
+    basis Im_32 :  108 PCs
+    basis Re_44 :   73 PCs
+    basis Im_44 :   81 PCs
+    basis Re_43 :  107 PCs
+    basis Im_43 :  109 PCs
+    basis Re_55 :   83 PCs
+    basis Im_55 :   89 PCs
+1095 coefficients in total (pca, 453 s)
+RBF fit: 5389 centres, degree-3 polynomial, 1095 outputs, max training residual 3.2e-09 (standardised)
+                     median        90%        max
+  (2, 2)            5.9e-06    8.8e-05    1.4e-03
+  (2, 1)            1.4e-04    7.4e-03    7.9e-01
+  (3, 3)            1.2e-05    2.5e-03    6.0e-01
+  (3, 2)            3.2e-04    5.3e-02    6.0e-01
+  (4, 4)            4.7e-05    5.9e-03    7.5e-01
+  (4, 3)            3.1e-04    3.4e-02    9.7e-01
+  (5, 5)            1.5e-05    1.0e-02    7.4e-01
+  h+ all modes      1.8e-05    1.1e-03    2.2e-02
+  h+ (2,2) only     5.8e-06    8.7e-05    1.4e-03
+done in 618 s: 1095 coefficients, h+ median 1.76e-05

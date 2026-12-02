@@ -1,0 +1,5 @@
+surrogate lnL at 2000 samples: 41 s
+model lnL at 2000 samples: 256 s (0 failed)
+lnL_model - lnL_surrogate: mean -0.003, sd 0.087, range [-0.989, +0.710]
+reweighting efficiency 0.992, ln<w> = lnZ_model - lnZ_sur = +0.001, max weight 0.0010
+median shift / sd: mtot -0.000, q -0.000, chi1 -0.000, chi2 +0.000, d_l +0.002, cos_iota +0.001, psi +0.002, ra -0.002, sin_dec -0.006, t_c -0.001, phi_c +0.001

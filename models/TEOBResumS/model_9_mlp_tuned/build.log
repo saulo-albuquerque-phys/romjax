@@ -1,0 +1,31 @@
+TEOBResumS / model_9_mlp_tuned
+{"n_basis": 1500, "n_test": 300, "representation": {"name": "coorbital", "pn_phase_order": 0.0, "amp_pn": false}, "reducer": {"name": "greedy", "tol": 1e-12}, "regressor": {"name": "mlp:gelu", "path": "models/TEOBResumS/mlp_tuned_params.npz"}, "quality_filter": "attachment", "sampling": {"name": "full"}}
+attachment filter on 6000 systems in 11 s: 311 excluded (5.2%)
+cache_version 3 | odd-m branch: R(mod 2pi) = 0.991, R(mod pi) = 0.971
+    basis A22   :   31 elements  (final residual^2 9.9e-13)
+    basis P22   :   21 elements  (final residual^2 7.1e-13)
+    basis Re_21 :   69 elements  (final residual^2 9.0e-13)
+    basis Im_21 :   77 elements  (final residual^2 9.8e-13)
+    basis Re_33 :   71 elements  (final residual^2 9.6e-13)
+    basis Im_33 :   80 elements  (final residual^2 8.3e-13)
+    basis Re_32 :  103 elements  (final residual^2 8.9e-13)
+    basis Im_32 :  110 elements  (final residual^2 8.0e-13)
+    basis Re_44 :   80 elements  (final residual^2 9.7e-13)
+    basis Im_44 :   81 elements  (final residual^2 7.8e-13)
+    basis Re_43 :  109 elements  (final residual^2 8.9e-13)
+    basis Im_43 :  113 elements  (final residual^2 8.5e-13)
+    basis Re_55 :   87 elements  (final residual^2 7.4e-13)
+    basis Im_55 :   90 elements  (final residual^2 7.4e-13)
+1122 coefficients in total (greedy, 1515 s)
+pretrained mlp:gelu from models/TEOBResumS/mlp_tuned_params.npz ({"width": 256, "depth": 6, "activation": "gelu", "split": true, "lr": 0.0003, "weight_decay": 0.0, "batch": 1024, "steps": 64000, "precision": "float32"}): training loss median 2.90e-03, mean 7.38e-02
+                     median        90%        max
+  (2, 2)            2.8e-04    2.1e-03    8.8e-03
+  (2, 1)            3.9e-04    2.6e-03    9.5e-01
+  (3, 3)            1.5e-03    1.2e-02    5.7e-01
+  (3, 2)            1.1e-03    1.4e-02    5.6e-01
+  (4, 4)            2.3e-03    1.4e-02    9.4e-01
+  (4, 3)            2.0e-03    3.2e-02    9.7e-01
+  (5, 5)            3.2e-03    2.6e-02    7.3e-01
+  h+ all modes      3.6e-04    2.9e-03    2.0e-02
+  h+ (2,2) only     2.9e-04    2.1e-03    8.8e-03
+done in 1723 s: 1122 coefficients, h+ median 3.59e-04

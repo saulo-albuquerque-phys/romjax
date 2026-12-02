@@ -1,0 +1,31 @@
+NRHybSur3dq8 / model_1_downsampling
+{"n_basis": 1500, "n_test": 300, "representation": {"name": "coorbital", "pn_phase_order": 0.0, "amp_pn": false}, "reducer": {"name": "greedy", "tol": 1e-12}, "regressor": {"name": "tps", "degree": 3, "smoothing": 0.0}, "quality_filter": null, "sampling": {"name": "downsample", "rel": 0.005, "dt_merger": 0.2, "breaks": [-1.0]}}
+cache_version 3 | odd-m branch: R(mod 2pi) = 0.998, R(mod pi) = 0.994
+downsample: 1828 of 25650 samples
+    basis A22   :   35 elements  (final residual^2 9.8e-13)
+    basis P22   :  107 elements  (final residual^2 8.6e-13)
+    basis Re_21 :  113 elements  (final residual^2 8.6e-13)
+    basis Im_21 :  108 elements  (final residual^2 9.0e-13)
+    basis Re_33 :  123 elements  (final residual^2 9.3e-13)
+    basis Im_33 :  108 elements  (final residual^2 9.5e-13)
+    basis Re_32 :  100 elements  (final residual^2 7.9e-13)
+    basis Im_32 :  117 elements  (final residual^2 9.4e-13)
+    basis Re_44 :   53 elements  (final residual^2 8.4e-13)
+    basis Im_44 :   71 elements  (final residual^2 8.8e-13)
+    basis Re_43 :  115 elements  (final residual^2 8.7e-13)
+    basis Im_43 :  109 elements  (final residual^2 9.4e-13)
+    basis Re_55 :  119 elements  (final residual^2 8.5e-13)
+    basis Im_55 :  111 elements  (final residual^2 9.4e-13)
+1389 coefficients in total (greedy, 118 s)
+RBF fit: 5700 centres, degree-3 polynomial, 1389 outputs, max training residual 1.5e-09 (standardised)
+                     median        90%        max
+  (2, 2)            1.1e-09    1.5e-07    2.0e-05
+  (2, 1)            3.2e-09    2.4e-07    1.2e-04
+  (3, 3)            1.4e-08    9.0e-07    7.6e-05
+  (3, 2)            2.9e-09    1.9e-07    3.7e-05
+  (4, 4)            3.6e-07    5.7e-06    1.7e-04
+  (4, 3)            2.8e-07    6.3e-06    1.7e-04
+  (5, 5)            1.3e-06    1.4e-05    6.3e-03
+  h+ all modes      9.6e-09    1.9e-07    2.6e-05
+  h+ (2,2) only     1.2e-09    1.5e-07    2.0e-05
+done in 298 s: 1389 coefficients, h+ median 9.56e-09

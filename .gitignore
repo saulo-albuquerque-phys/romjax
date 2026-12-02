@@ -1,0 +1,41 @@
+# Datasets and built surrogates are regenerable and large
+data/
+*.h5
+*.npz
+
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
+
+# never commit credentials
+*.token
+.env
+models/.err_*
+
+# personal notes, never published
+private/
+drive_upload/
+
+# Paper drafts: kept locally (and in their own place), not in this repository
+paper/
+paper_2/
+paper_2_new/
+paper_3/
+paper_*/
+
+# Internal working material: kept locally, not in this repository
+BRANCH_NOTES.md
+explorations/
+logs/
+notebooks/* copy*.ipynb
+
+# Outputs of the figure and table scripts (the folders and the fig_modes system file are tracked)
+figures/*
+!figures/.gitkeep
+!figures/fig_modes_SEOBNRv5HM.json
+tables/*
+!tables/.gitkeep

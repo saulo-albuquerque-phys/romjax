@@ -1,0 +1,40 @@
+{
+ "model": "IMRPhenomTHM",
+ "variant": "model_9_mlp_tuned",
+ "dataset": "/content/data/IMRPhenomTHM_25k.h5",
+ "build": {
+  "n_basis": 1500,
+  "n_test": 300,
+  "n_train": 24000,
+  "test_from_row": 24000,
+  "representation": {
+   "name": "coorbital",
+   "pn_phase_order": 0.0,
+   "amp_pn": false
+  },
+  "reducer": {
+   "name": "greedy",
+   "tol": 1e-12
+  },
+  "regressor": {
+   "name": "mlp:gelu",
+   "width": 256,
+   "depth": 6,
+   "activation": "gelu",
+   "split": true,
+   "steps": 64000,
+   "batch": 1024,
+   "lr": 0.001,
+   "weight_decay": 0.0001,
+   "warmup": 1000,
+   "val_frac": 0.1,
+   "seed": 0,
+   "precision": "float32"
+  },
+  "quality_filter": null,
+  "sampling": {
+   "name": "full"
+  }
+ },
+ "provenance": "IMRPhenomTHM_25k.h5: 24000 training of 25000, model IMRPhenomTHM, q_density=edge (w=4, knee=2), lalsuite 7.26.15"
+}

@@ -1,0 +1,31 @@
+{
+ "model": "NRHybSur3dq8",
+ "variant": "model_0_default",
+ "dataset": "/content/data/NRHybSur3dq8_25k.h5",
+ "build": {
+  "n_basis": 1500,
+  "n_test": 300,
+  "n_train": 12000,
+  "test_from_row": 24000,
+  "representation": {
+   "name": "coorbital",
+   "pn_phase_order": 0.0,
+   "amp_pn": false
+  },
+  "reducer": {
+   "name": "greedy",
+   "tol": 1e-12
+  },
+  "regressor": {
+   "name": "tps",
+   "degree": 3,
+   "smoothing": 0.0,
+   "length_scales": null
+  },
+  "quality_filter": null,
+  "sampling": {
+   "name": "full"
+  }
+ },
+ "provenance": "NRHybSur3dq8_25k.h5: 12000 training of 25000, model NRHybSur3dq8, q_density=edge (w=4, knee=2), gwsurrogate 1.1.9"
+}

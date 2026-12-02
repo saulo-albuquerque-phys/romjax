@@ -1,0 +1,30 @@
+SEOBNRv5HM / model_0_default
+{"n_basis": 1500, "n_test": 300, "n_train": 12000, "test_from_row": 24000, "representation": {"name": "coorbital", "pn_phase_order": 0.0, "amp_pn": false}, "reducer": {"name": "greedy", "tol": 1e-12}, "regressor": {"name": "tps", "degree": 3, "smoothing": 0.0, "length_scales": null}, "quality_filter": null, "sampling": {"name": "full"}}
+cache_version 3 | odd-m branch: R(mod 2pi) = 0.993, R(mod pi) = 0.974
+    basis A22   :   22 elements  (final residual^2 7.8e-13)
+    basis P22   :   18 elements  (final residual^2 7.8e-13)
+    basis Re_21 :   38 elements  (final residual^2 9.0e-13)
+    basis Im_21 :   34 elements  (final residual^2 7.8e-13)
+    basis Re_33 :   44 elements  (final residual^2 9.2e-13)
+    basis Im_33 :   29 elements  (final residual^2 9.5e-13)
+    basis Re_32 :   41 elements  (final residual^2 9.8e-13)
+    basis Im_32 :   54 elements  (final residual^2 9.8e-13)
+    basis Re_44 :   35 elements  (final residual^2 9.3e-13)
+    basis Im_44 :   42 elements  (final residual^2 9.1e-13)
+    basis Re_43 :   65 elements  (final residual^2 9.9e-13)
+    basis Im_43 :   70 elements  (final residual^2 9.9e-13)
+    basis Re_55 :   63 elements  (final residual^2 9.6e-13)
+    basis Im_55 :   52 elements  (final residual^2 9.9e-13)
+607 coefficients in total (greedy, 411 s)
+RBF fit: 12000 centres, degree-3 polynomial, 607 outputs, max training residual 3.0e-09 (standardised)
+                     median        90%        max
+  (2, 2)            1.0e-07    1.4e-06    7.6e-05
+  (2, 1)            2.2e-07    5.4e-06    5.4e-01
+  (3, 3)            5.4e-07    1.5e-05    3.2e-01
+  (3, 2)            4.4e-07    5.5e-06    3.4e-03
+  (4, 4)            9.2e-07    1.3e-05    6.0e-04
+  (4, 3)            2.0e-06    1.8e-04    8.7e-01
+  (5, 5)            2.9e-06    4.1e-05    8.4e-01
+  h+ all modes      1.8e-07    1.9e-06    9.6e-05
+  h+ (2,2) only     1.0e-07    1.4e-06    7.6e-05
+done in 786 s: 607 coefficients, h+ median 1.76e-07

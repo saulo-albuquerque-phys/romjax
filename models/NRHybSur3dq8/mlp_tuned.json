@@ -1,0 +1,11 @@
+{
+ "width": 256,
+ "depth": 6,
+ "activation": "gelu",
+ "split": true,
+ "lr": 0.001,
+ "weight_decay": 0.0001,
+ "batch": 1024,
+ "steps": 64000,
+ "precision": "float32"
+}

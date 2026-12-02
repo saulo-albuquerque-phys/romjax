@@ -1,0 +1,30 @@
+NRHybSur3dq8 / model_9_mlp_tuned
+{"n_basis": 1500, "n_test": 300, "representation": {"name": "coorbital", "pn_phase_order": 0.0, "amp_pn": false}, "reducer": {"name": "greedy", "tol": 1e-12}, "regressor": {"name": "mlp:gelu", "path": "models/NRHybSur3dq8/mlp_tuned_params.npz"}, "quality_filter": null, "sampling": {"name": "full"}}
+cache_version 3 | odd-m branch: R(mod 2pi) = 0.998, R(mod pi) = 0.994
+    basis A22   :   34 elements  (final residual^2 8.8e-13)
+    basis P22   :  107 elements  (final residual^2 7.5e-13)
+    basis Re_21 :  114 elements  (final residual^2 9.7e-13)
+    basis Im_21 :  106 elements  (final residual^2 9.8e-13)
+    basis Re_33 :  124 elements  (final residual^2 9.3e-13)
+    basis Im_33 :  106 elements  (final residual^2 1.0e-12)
+    basis Re_32 :   99 elements  (final residual^2 8.7e-13)
+    basis Im_32 :  118 elements  (final residual^2 9.7e-13)
+    basis Re_44 :   53 elements  (final residual^2 8.9e-13)
+    basis Im_44 :   72 elements  (final residual^2 9.1e-13)
+    basis Re_43 :  114 elements  (final residual^2 8.5e-13)
+    basis Im_43 :  109 elements  (final residual^2 7.6e-13)
+    basis Re_55 :  117 elements  (final residual^2 9.1e-13)
+    basis Im_55 :  111 elements  (final residual^2 9.1e-13)
+1384 coefficients in total (greedy, 1686 s)
+pretrained mlp:gelu from models/NRHybSur3dq8/mlp_tuned_params.npz ({"width": 256, "depth": 6, "activation": "gelu", "split": true, "lr": 0.001, "weight_decay": 0.0001, "batch": 1024, "steps": 64000, "precision": "float32"}): training loss median 6.35e-07, mean 1.18e-06
+                     median        90%        max
+  (2, 2)            1.6e-05    8.1e-05    2.7e-04
+  (2, 1)            1.2e-05    5.8e-05    3.4e-04
+  (3, 3)            5.4e-05    2.3e-04    7.3e-04
+  (3, 2)            4.2e-05    2.4e-04    1.2e-03
+  (4, 4)            1.1e-04    5.1e-04    2.2e-03
+  (4, 3)            1.0e-04    6.0e-04    2.4e-03
+  (5, 5)            2.0e-04    9.2e-04    5.4e-03
+  h+ all modes      1.8e-05    8.9e-05    4.0e-04
+  h+ (2,2) only     1.6e-05    8.2e-05    2.8e-04
+done in 1925 s: 1384 coefficients, h+ median 1.81e-05

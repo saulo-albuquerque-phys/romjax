@@ -1,0 +1,24 @@
+IMRPhenomTHM / model_10_mlp_targets
+{"n_basis": 1500, "n_test": 300, "n_train": null, "test_from_row": null, "representation": {"name": "coorbital", "pn_phase_order": 0.0, "amp_pn": false}, "reducer": {"name": "greedy", "tol": 1e-12}, "regressor": {"name": "mlp:gelu", "path": "models/IMRPhenomTHM/mlp_targets_params.npz"}, "quality_filter": null, "sampling": {"name": "full"}}
+cache_version 3 | odd-m branch: R(mod 2pi) = 0.997, R(mod pi) = 0.990
+    basis A22   :   34 elements  (final residual^2 6.5e-13)
+    basis P22   :   20 elements  (final residual^2 6.9e-13)
+    basis Re_21 :   92 elements  (final residual^2 9.1e-13)
+    basis Im_21 :   68 elements  (final residual^2 9.6e-13)
+    basis Re_33 :   68 elements  (final residual^2 9.5e-13)
+    basis Im_33 :   54 elements  (final residual^2 9.5e-13)
+    basis Re_44 :   69 elements  (final residual^2 9.0e-13)
+    basis Im_44 :   85 elements  (final residual^2 9.5e-13)
+    basis Re_55 :   83 elements  (final residual^2 7.9e-13)
+    basis Im_55 :   77 elements  (final residual^2 8.3e-13)
+650 coefficients in total (greedy, 1478 s)
+pretrained mlp:gelu from models/IMRPhenomTHM/mlp_targets_params.npz ({"A22": {"width": 256, "depth": 6, "lr": 0.003, "weight_decay": 0.0001, "batch": 512, "steps": 64000}, "P22": {"width": 512, "depth": 8, "lr": 0.001, "weight_decay": 1e-05, "batch": 1024, "steps": 64000}, "Re_21": {"width": 512, "depth": 8, "lr": 0.001, "weight_decay": 1e-05, "batch": 1024, "steps": 64000}, "Im_21": {"width": 512, "depth": 8, "lr": 0.001, "weight_decay": 1e-05, "batch": 1024, "steps": 64000}, "Re_33": {"width": 512, "depth": 6, "lr": 0.001, "weight_decay": 1e-05, "batch": 1024, "steps": 64000}, "Im_33": {"width": 1024, "depth": 6, "lr": 0.001, "weight_decay": 0.0, "batch": 256, "steps": 64000}, "Re_44": {"width": 256, "depth": 6, "lr": 0.003, "weight_decay": 0.0001, "batch": 512, "steps": 64000}, "Im_44": {"width": 512, "depth": 8, "lr": 0.001, "weight_decay": 1e-05, "batch": 1024, "steps": 64000}, "Re_55": {"width": 512, "depth": 6, "lr": 0.001, "weight_decay": 1e-05, "batch": 1024, "steps": 64000}, "Im_55": {"width": 1024, "depth": 6, "lr": 0.001, "weight_decay": 0.0, "batch": 256, "steps": 64000}}): training loss median 3.98e-07, mean 1.37e-06
+                     median        90%        max
+  (2, 2)            6.1e-07    2.2e-06    2.0e-05
+  (2, 1)            5.1e-07    3.7e-06    4.6e-01
+  (3, 3)            2.1e-06    1.2e-05    7.3e-03
+  (4, 4)            4.1e-06    1.7e-05    1.3e-04
+  (5, 5)            7.7e-06    3.5e-05    3.9e-03
+  h+ all modes      1.3e-06    7.2e-06    4.4e-05
+  h+ (2,2) only     6.4e-07    2.4e-06    2.0e-05
+done in 1716 s: 650 coefficients, h+ median 1.33e-06

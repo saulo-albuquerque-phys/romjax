@@ -1,0 +1,17 @@
+# Local (macOS, osx-64) build environment for romjax:
+#   micromamba create -f environment.yml && micromamba run -n romjax pip install -e ".[dev,ml]"
+# JAX comes from conda-forge: PyPI has no Intel-Mac jaxlib after 0.4.38.
+# GPU timings are measured on Colab with Colab's own JAX (notebooks/colab_benchmark.ipynb).
+name: romjax
+channels: [conda-forge]
+dependencies:
+  - python=3.12
+  - pip
+  - numpy
+  - scipy
+  - h5py
+  - jax=0.10.2
+  - jaxlib=0.10.2
+  - pip:
+      - optax
+      - pytest

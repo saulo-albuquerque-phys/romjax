@@ -1,0 +1,24 @@
+IMRPhenomTHM / model_5_gpr
+{"n_basis": 1500, "n_test": 300, "representation": {"name": "coorbital", "pn_phase_order": 0.0, "amp_pn": false}, "reducer": {"name": "greedy", "tol": 1e-12}, "regressor": {"name": "gpr", "noise": null, "n_hyper": 2000, "seed": 0}, "quality_filter": null, "sampling": {"name": "full"}}
+cache_version 3 | odd-m branch: R(mod 2pi) = 0.997, R(mod pi) = 0.990
+    basis A22   :   34 elements  (final residual^2 6.5e-13)
+    basis P22   :   20 elements  (final residual^2 6.9e-13)
+    basis Re_21 :   92 elements  (final residual^2 9.1e-13)
+    basis Im_21 :   68 elements  (final residual^2 9.6e-13)
+    basis Re_33 :   68 elements  (final residual^2 9.5e-13)
+    basis Im_33 :   54 elements  (final residual^2 9.5e-13)
+    basis Re_44 :   69 elements  (final residual^2 9.0e-13)
+    basis Im_44 :   85 elements  (final residual^2 9.5e-13)
+    basis Re_55 :   83 elements  (final residual^2 7.9e-13)
+    basis Im_55 :   77 elements  (final residual^2 8.3e-13)
+650 coefficients in total (greedy, 791 s)
+GPR fit: 5700 points, Matern-5/2, ell [3.082, 6.918, 8.517], signal 8.040, noise 7.4e-03 (learned; hyperparameters on 2000 points, nlml -3.750)
+                     median        90%        max
+  (2, 2)            2.4e-08    4.0e-07    2.0e-05
+  (2, 1)            1.4e-07    2.2e-05    1.6e-01
+  (3, 3)            1.3e-07    4.0e-06    4.5e-02
+  (4, 4)            2.2e-07    3.9e-06    1.7e-04
+  (5, 5)            4.4e-07    7.9e-06    3.9e-03
+  h+ all modes      6.5e-08    1.1e-06    4.5e-05
+  h+ (2,2) only     2.4e-08    4.0e-07    2.0e-05
+done in 956 s: 650 coefficients, h+ median 6.47e-08

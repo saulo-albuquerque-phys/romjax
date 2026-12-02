@@ -1,0 +1,44 @@
+{
+ "model": "NRHybSur3dq8",
+ "variant": "model_8_pca_matched",
+ "dataset": "GW_SBI_Ringdown/data/qedge_nrsur/NRHybSur3dq8_edge.h5",
+ "build": {
+  "n_basis": 1500,
+  "n_test": 300,
+  "representation": {
+   "name": "coorbital",
+   "pn_phase_order": 0.0,
+   "amp_pn": false
+  },
+  "reducer": {
+   "name": "pca",
+   "n": {
+    "A22": 34,
+    "P22": 107,
+    "Re_21": 114,
+    "Im_21": 106,
+    "Re_33": 124,
+    "Im_33": 106,
+    "Re_32": 99,
+    "Im_32": 118,
+    "Re_44": 53,
+    "Im_44": 72,
+    "Re_43": 114,
+    "Im_43": 109,
+    "Re_55": 117,
+    "Im_55": 111
+   },
+   "tol": null
+  },
+  "regressor": {
+   "name": "tps",
+   "degree": 3,
+   "smoothing": 0.0
+  },
+  "quality_filter": null,
+  "sampling": {
+   "name": "full"
+  }
+ },
+ "provenance": "NRHybSur3dq8_edge.h5: 5700 training of 6000, model NRHybSur3dq8, q_density=uniform"
+}

@@ -1,0 +1,21 @@
+{
+ "dataset": "GW_SBI_Ringdown/data/qedge_nrsur/NRHybSur3dq8_edge.h5",
+ "build": {
+  "n_basis": 1500,
+  "n_test": 300,
+  "representation": {
+   "name": "coorbital"
+  },
+  "reducer": {
+   "name": "greedy",
+   "tol": 1e-12
+  },
+  "regressor": {
+   "name": "tps",
+   "degree": 3,
+   "smoothing": 0.0
+  },
+  "quality_filter": null
+ },
+ "provenance": "NRHybSur3dq8_edge.h5: 5700 training of 6000, model NRHybSur3dq8, q_density=uniform"
+}

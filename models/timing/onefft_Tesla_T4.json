@@ -1,0 +1,11 @@
+{
+ "device": "Tesla T4",
+ "platform": "gpu",
+ "surrogate": "models/timing/SEOBNRv5HM_24k_timing_only.npz",
+ "agreement": null,
+ "us_per_call": {
+  "1": {"marginalised_7fft": 4917.31799999684, "fixed_phase_7fft": 4872.475500008022, "fixed_phase_1fft": 3458.6055000147553},
+  "64": {"marginalised_7fft": 1282.2386093747084, "fixed_phase_7fft": 1269.7653203121995, "fixed_phase_1fft": 544.2769218748645},
+  "512": {"marginalised_7fft": 1163.7624521484424, "fixed_phase_7fft": 1163.7098974609517, "fixed_phase_1fft": 503.57749609381}
+ }
+}

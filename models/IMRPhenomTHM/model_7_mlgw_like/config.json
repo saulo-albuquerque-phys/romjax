@@ -1,0 +1,39 @@
+{
+ "model": "IMRPhenomTHM",
+ "variant": "model_7_mlgw_like",
+ "dataset": "GW_SBI_Ringdown/data/qedge_thm/IMRPhenomTHM_edge.h5",
+ "build": {
+  "n_basis": 1500,
+  "n_test": 300,
+  "representation": {
+   "name": "coorbital",
+   "pn_phase_order": 2.0,
+   "amp_pn": true
+  },
+  "reducer": {
+   "name": "pca",
+   "n": null,
+   "tol": 1e-12
+  },
+  "regressor": {
+   "name": "mlp",
+   "width": 256,
+   "depth": 4,
+   "steps": 30000,
+   "batch": 512,
+   "lr": 0.001,
+   "val_frac": 0.1,
+   "seed": 0
+  },
+  "quality_filter": null,
+  "sampling": {
+   "name": "downsample",
+   "rel": 0.005,
+   "dt_merger": 0.2,
+   "breaks": [
+    -1.0
+   ]
+  }
+ },
+ "provenance": "IMRPhenomTHM_edge.h5: 5700 training of 6000, model IMRPhenomTHM, q_density=uniform"
+}
